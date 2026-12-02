@@ -14,7 +14,7 @@ body, html {
 }
 
 .hero-text {
-   text-align: center;
+   text-align: start;
    position: absolute;
    top: 50%;
    left: 50%;
@@ -64,28 +64,27 @@ p.description {
    color: white;
 }
 
+/* 
+   Styles the footer.
+   Current set at the bottom of the page, and only appears after scrolling
+   down.
+*/
 .footer {
    width: 100%;
-   background-color: MediumSeaGreen;
-   color: white;
-   bottom: 0;
-   left: 0;
-   position: fixed;
-   background-attachment: scroll;
-   
+   background-color: mediumseagreen;
 }
 
 p.time-footer {
    font-weight: bold;
-   padding: 10px;
-   color: white;
+   color: whitesmoke;
 }
 
 .times {
-   position: aboslute;
+   background-color: mediumseagreen;
+   width: 100%;
+   color: whitesmoke;
    float: left;
    list-style-type: none;
-   overflow: hidden;
    font-family: Arial, Helvetica, sans-serif;
    font-weight: lighter;
    padding: 10px;

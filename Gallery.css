@@ -2,17 +2,16 @@
 body, html {
    height: 100%;
    background-color: #adadad;
+   margin: 0;
 }
 
 /* Sets the title at the top left of the page */
 .title-text {
-   text-align: start;
    position: relative;
-   margin-top: 10px;
-   margin-bottom: 10px;
+   margin: 10px;
    left: 50%;
    transform: translate(-50%, -50%);
-   color: white;
+   color: whitesmoke;
    font-family: 'Comfortaa', sans-serif;
    font-weight: lighter;
    font-size: 10px;
@@ -23,8 +22,7 @@ body, html {
 */
 .topnav {
    list-style-type: none;
-   margin: 0;
-   padding: 0;
+   margin: 10px;
    overflow: hidden;
    background-color: mediumseagreen;
    float: left;
@@ -40,6 +38,7 @@ body, html {
    padding: 14px;
    font-family: 'Comfortaa', sans-serif;
    font-weight: lighter;
+   text-decoration-line: none;
 }
 
 .topnav li:hover {
@@ -61,36 +60,6 @@ p.description {
 }
 
 /* 
-   Styles the footer.
-   Current set at the bottom of the page, and only appears after scrolling
-   down.
-*/
-.footer {
-   width: 100%;
-   background-color: MediumSeaGreen;
-   color: whitesmoke;
-   left: 0;
-   bottom: 0;
-   position: fixed;
-}
-
-p.time-footer {
-   font-weight: bold;
-   padding: 10px;
-   color: whitesmoke;
-}
-
-.times {
-   position: sticky;
-   float: left;
-   list-style-type: none;
-   overflow: hidden;
-   font-family: Arial, Helvetica, sans-serif;
-   font-weight: lighter;
-   padding: 10px;
-}
-
-/* 
    Slideshow styling
 */
 * {box-sizing:border-box}
@@ -101,15 +70,15 @@ p.time-footer {
    flex-direction: column;
    align-items: center;
    margin: 30px;
-   justify-content: center;
+   justify-content: end;
    height: 500px;
+   flex-grow: 1;
 }
 
 .slideshow {
    max-width: 1000px;
    position: relative;
    width: 100%;
-   position: relative;
 }
 
 .dot {
@@ -215,4 +184,30 @@ p.time-footer {
 @keyframes fade {
    from {opacity: .4}
    to {opacity: 1}
+}
+
+/* 
+   Styles the footer.
+   Current set at the bottom of the page, and only appears after scrolling
+   down.
+*/
+.footer {
+   width: 100%;
+   background-color: mediumseagreen;
+}
+
+p.time-footer {
+   font-weight: bold;
+   color: whitesmoke;
+}
+
+.times {
+   background-color: mediumseagreen;
+   width: 100%;
+   color: whitesmoke;
+   float: left;
+   list-style-type: none;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: lighter;
+   padding: 10px;
 }
