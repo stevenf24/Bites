@@ -74,18 +74,33 @@ p.description {
 .main-feed {
    height: 50%;
    border: 3px, solid mediumseagreen;
+   padding: 0;
 }
 
 .about-us {
    text-align: center;
 }
 
+.img-div {
+   width: 20%;
+   height: 20%;
+   display: inline-block;
+   margin-right: 500px;
+}
+
+.about-image {
+   max-width: 200%;
+   height: 200%;
+}
+
 .about-paragraph {
    text-align: center;
    background-color:lightgray;
-   margin-left: auto;
-   width: 50%;
-   
+}
+
+.par-div {
+   margin: 450px;
+   display: inline-block;
 }
 
 /* 
