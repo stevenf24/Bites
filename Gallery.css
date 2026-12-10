@@ -25,11 +25,14 @@ body, html {
    margin: 10px;
    overflow: hidden;
    background-color: mediumseagreen;
-   float: left;
 }
 
 .topnav a {
    text-decoration: none;
+}
+
+.cart-button {
+   float: right;
 }
 
 .topnav li {

@@ -2,7 +2,19 @@
 
 body, html {
    height: 100%;
-   background-color: whitesmoke;
+   background-color: #adadad;
+   margin: 0;
+}
+
+.title-text {
+   position: relative;
+   margin: 10px;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: whitesmoke;
+   font-family: 'Comfortaa', sans-serif;
+   font-weight: lighter;
+   font-size: 10px;
 }
 
 .hero-image {
@@ -38,14 +50,20 @@ body, html {
 /*.topnav li {
    float: left;
 }*/
-
 .topnav li {
    float: left;
    display: block;
    color: white;
    text-align: center;
    padding: 14px 16px;
-   text-decoration: none;
+}
+
+.topnav a {
+   text-decoration-line: none;
+}
+
+.cart-button {
+   float: right;
 }
 
 .topnav li:hover {
@@ -85,11 +103,11 @@ p.description {
    width: 20%;
    height: 20%;
    display: inline-block;
-   margin-right: 500px;
+   margin-right: 350px;
 }
 
 .about-image {
-   max-width: 200%;
+   max-width: 100%;
    height: 200%;
 }
 
@@ -99,8 +117,10 @@ p.description {
 }
 
 .par-div {
-   margin: 450px;
+   margin: auto;
    display: inline-block;
+   width: 20%;
+   height: 20%;
 }
 
 /* 
@@ -111,6 +131,7 @@ p.description {
 .footer {
    width: 100%;
    background-color: mediumseagreen;
+   position: absolute;
 }
 
 p.time-footer {
@@ -120,7 +141,7 @@ p.time-footer {
 
 .times {
    background-color: mediumseagreen;
-   width: 100%;
+   width: auto;
    color: whitesmoke;
    float: left;
    list-style-type: none;
