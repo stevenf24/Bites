@@ -19,11 +19,10 @@ body, html {
 
 .hero-image {
    background-image: url("Fast-Food-Restaurants.jpg");
-   height: 50%;
-	
    background-position: center;
    background-repeat: no-repeat;
    background-size: cover;
+   height: 50%;
    position: relative;
 }
 
@@ -41,10 +40,9 @@ body, html {
 
 .topnav {
    list-style-type: none;
-   margin: 10;
    padding: 0;
    overflow: hidden;
-   background-color: MediumSeaGreen;
+   background-color: mediumseagreen;
 }
 
 /*.topnav li {
@@ -64,12 +62,18 @@ body, html {
 
 .cart-button {
    float: right;
+   margin-right: 10px;
 }
 
 .topnav li:hover {
-   background-color: #111;
+   background-color: #adadad;
 }
 
+/****** Sets and formats the main feed *******/
+
+/*
+   Styles the "About Us" block
+*/
 .about {
    alignment: center;
 }
@@ -91,8 +95,9 @@ p.description {
 */
 .main-feed {
    height: 50%;
-   border: 3px, solid mediumseagreen;
    padding: 0;
+   background-color: white;
+   border: 2px, solid #adadad;
 }
 
 .about-us {

@@ -8,15 +8,24 @@ body, html {
    margin: 0;
 }
 
+.title-text {
+   position: static;
+   transform: translate(-50%, -50%);
+   color: whitesmoke;
+   font-family: 'Comfortaa', sans-serif;
+   font-weight: lighter;
+   font-size: 10px;
+}
+
 /*
    Sets and formats the hero image:
 */
 .hero-image {
    background-image: url("Fast-Food-Restaurants.jpg");
-   height: 50%;
    background-position: center;
    background-repeat: no-repeat;
    background-size: cover;
+   height: 50%;
    position: relative;
 }
 
@@ -24,14 +33,14 @@ body, html {
    Sets and formats the hero image text:
 */
 .hero-text {
-   text-align: center;
+   text-align: start;
    position: absolute;
    top: 50%;
    left: 50%;
    transform: translate(-50%, -50%);
-   color: whitesmoke;
-   font-family: Arial, Helvetica, sans-serif;
-   font-weight: lighter;
+   color: white;
+   font-family: 'Poppins', sans-serif;
+   font-weight: 500;
    font-size: 30px;
 }
 
@@ -41,14 +50,9 @@ body, html {
 
 .topnav {
    list-style-type: none;
-   margin: 0;
    padding: 0;
    overflow: hidden;
    background-color: MediumSeaGreen;
-}
-
-.topnav a {
-
 }
 
 .topnav li {
@@ -59,13 +63,18 @@ body, html {
    text-decoration: none;
 }
 
+
+.topnav a {
+   text-decoration: none;
+}
+
 .cart-button{
    float: right;
    margin-right: 10px;
 }
 
 .topnav li:hover {
-   background-color: #111;
+   background-color: #adadad;
 }
 
 .menu {
@@ -95,25 +104,20 @@ h1 {
 .footer {
    width: 100%;
    background-color: MediumSeaGreen;
-   color: white;
-   bottom: 0;
-   left: 0;
-   position: relative;
-   background-attachment: scroll;
-   
+   position: absolute;  
 }
 
 p.time-footer {
    font-weight: bold;
-   padding: 10px;
-   color: white;
+   color: whitesmoke;
 }
 
 .times {
-   position: aboslute;
+   background-color: mediumseagreen;
+   width: auto;
+   color: whitesmoke;
    float: left;
    list-style-type: none;
-   overflow: hidden;
    font-family: Arial, Helvetica, sans-serif;
    font-weight: lighter;
    padding: 10px;
