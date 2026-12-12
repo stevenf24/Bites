@@ -1,30 +1,49 @@
-/* Styles the height and background color for the overall html and body elements */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+/*
+   Styles the height and background color 
+   for the overall html and body elements:
+*/
 body, html {
    height: 100%;
    background-color: #adadad;
    margin: 0;
 }
 
-/* Sets the title at the top left of the page */
-.title-text {
+/* 
+   Sets the title at the top left of the page
+*/
+.title-container {
+   width: auto;
+   margin: 15px;
+}
+
+.header-title {
    position: relative;
-   margin: 10px;
-   left: 50%;
-   transform: translate(-50%, -50%);
+   translate: (-50%, -50%);
+   text-align: left;
    color: whitesmoke;
-   font-family: 'Comfortaa', sans-serif;
-   font-weight: lighter;
-   font-size: 10px;
+   font-family: 'Poppins', sans-serif;
+   font-weight: bolder;
+   font-size: 25px;
 }
 
 /* Styles the navigation menu.
-   Currently set at the top left side of the page.
+   It's width take's the whole width of the page:
 */
 .topnav {
    list-style-type: none;
-   margin: 10px;
    overflow: hidden;
    background-color: mediumseagreen;
+}
+
+.topnav li {
+   float: left;
+   text-align: center;
+   padding: 14px;
+   font-family: 'Poppins', sans-serif;
+   font-weight: lighter;
+   text-decoration-line: none;
 }
 
 .topnav a {
@@ -35,21 +54,12 @@ body, html {
    float: right;
 }
 
-.topnav li {
-   float: left;
-   text-align: center;
-   padding: 14px;
-   font-family: 'Comfortaa', sans-serif;
-   font-weight: lighter;
-   text-decoration-line: none;
-}
-
 .topnav li:hover {
    background-color: whitesmoke;
 }
 
 .about {
-   alignment: center;
+   text-align: center;
 }
 
 p.about-title {
@@ -159,7 +169,7 @@ p.description {
 .imageText {
    color: MediumSeaGreen;
    font-size: 12px;
-   padding 8px 12px;
+   padding: 8px 12px;
    position: absolute;
    top: 0;
 }

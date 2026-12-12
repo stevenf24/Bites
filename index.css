@@ -1,20 +1,34 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
 
+/*
+   Sets the overall height, background color, and margin
+   for the overall body and html elements
+*/
 body, html {
    height: 100%;
    background-color: #adadad;
    margin: 0;
 }
 
-.title-text {
-   position: relative;
-   margin: 10px;
+/*
+   Sets and styles the title at the
+   top left of the page:
+*/
+.title-container {
+   width: auto;
+   margin: 15px;
+}
+
+.header-title {
+   overflow: hidden;
+   top: 50%;
    left: 50%;
-   transform: translate(-50%, -50%);
+   translate: (-50%, -50%);
+   text-align: left;
    color: whitesmoke;
-   font-family: 'Comfortaa', sans-serif;
-   font-weight: lighter;
-   font-size: 10px;
+   font-family: 'Poppins', sans-serif;
+   font-weight: bolder;
+   font-size: 25px;
 }
 
 .hero-image {
@@ -35,7 +49,7 @@ body, html {
    color: white;
    font-family: 'Poppins', sans-serif;
    font-weight: 500;
-   font-size: 30px;
+   font-size: 19px;
 }
 
 .topnav {
@@ -98,10 +112,13 @@ p.description {
    padding: 0;
    background-color: white;
    border: 2px, solid #adadad;
+   width: auto;
 }
 
 .about-us {
    text-align: center;
+   border: 2px, solid mediumseagreen;
+   border-style: outset;
 }
 
 .img-div {
