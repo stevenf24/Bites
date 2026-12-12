@@ -43,7 +43,6 @@ body, html {
    padding: 14px;
    font-family: 'Poppins', sans-serif;
    font-weight: lighter;
-   text-decoration-line: none;
 }
 
 .topnav a {
@@ -178,7 +177,7 @@ p.description {
    cursor: pointer;
    height: 15px;
    width: 15px;
-   margin 0 2px;
+   margin: 0 2px;
    background-color: #bbb;
    border-radius: 50%;
    display: inline-block;
